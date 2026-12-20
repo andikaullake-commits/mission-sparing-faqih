@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MISSION: SPARING FAQIH</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px 0;
+    background:
+      radial-gradient(circle at top, #401010 0%, transparent 45%),
+      linear-gradient(135deg, #050505, #151515, #080808);
+    color: white;
+    font-family: 'Rajdhani', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg, transparent, transparent 3px,
+      rgba(255,255,255,0.025) 4px
+    );
+    pointer-events: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 440px;
+    padding: 35px 22px;
+    background: rgba(15,15,15,0.95);
+    border: 1px solid #ff2525;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 0 15px #ff252566,
+                0 0 50px #ff000022;
+    animation: masuk 0.8s ease;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes masuk {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.tag {
+    color: #ff3333;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(22px, 7vw, 29px);
+    font-weight: 900;
+    text-shadow: 0 0 15px red;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #ff3333;
+    font-size: clamp(16px, 5vw, 21px);
+    text-shadow: 0 0 12px red;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.5;
+    color: #ddd;
+    font-weight: 600;
+}
+
+.highlight {
+    color: #ff3333;
+    font-weight: 700;
+}
+
+.sparing {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(19px, 6vw, 25px);
+    color: #ff3333;
+    text-shadow: 0 0 20px red;
+    margin: 25px 0;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        text-shadow: 0 0 30px red, 0 0 50px red;
+        transform: scale(1.05);
+    }
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
+    min-height: 55px;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 14px 28px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    touch-action: manipulation;
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+#yes {
+    background: #00e676;
+    color: black;
+    box-shadow: 0 0 18px #00e67688;
+}
+
+#no {
+    background: #ff2525;
+    color: white;
+    box-shadow: 0 0 18px #ff252588;
+    position: relative;
+}
+
+#message {
+    color: #ffcc00;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.hidden {
+    display: none;
+}
+
+.success-title {
+    color: #00ff88;
+    text-shadow: 0 0 20px #00ff88;
+}
+
+.success-text {
+    font-size: 21px;
+    line-height: 1.7;
+}
+
+.footer {
+    margin-top: 30px;
+    font-family: 'Orbitron', sans-serif;
+    color: #666;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 360px) {
+    .container {
+        padding: 28px 15px;
+    }
+
+    button {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="page1">
+
+    <div class="tag">⚠️ SPECIAL MISSION ⚠️</div>
+
+    <h1>YOI KANDA!</h1>
+
+    <p>
+        HAI KAMU! IYAA KAMU! 😎
+        <br>
+        SENYUM DULU DONG BOY!
+        <br><br>
+        NAH GITU DONG!
+        <br>
+        INI BARU FAQIH YANG GW KENAL!
+    </p>
+
+    <div class="sparing">
+        READY TO SPARING?
+    </div>
+
+    <p>
+        Gw cuma mau ngajak lu,
+        <br>
+        <span class="highlight">FAQIH!</span>
+    </p>
+
+    <h2>MAU YA SPARING SAMA GW? 🔥</h2>
+
+    <div class="buttons">
+        <button id="yes" onclick="klikYes()">YES 🔥</button>
+        <button id="no" onclick="klikNo()">NO 💀</button>
+    </div>
+
+    <div id="message"></div>
+
+    <div class="footer">NO EXCUSES • JUST SPARING</div>
+</div>
+
+<div class="container hidden" id="success">
+
+    <div class="tag">MISSION ACCEPTED</div>
+
+    <h1 class="success-title">GASSS FAQIH!!</h1>
+
+    <div class="sparing">🔥 LET'S GO 🔥</div>
+
+    <p class="success-text">
+        YA UDAH BOY!
+        <br><br>
+        <span class="highlight">LOGIN SEKARANG!</span>
+        <br><br>
+        CHAT GW SEKARANG!
+        <br><br>
+        KITA SPARING TIPIS-TIPIS! 😈
+    </p>
+
+    <h2>JANGAN KABUR LAGI!</h2>
+
+    <div class="footer">MISSION COMPLETED</div>
+</div>
+
+<script>
+let noCount = 0;
+
+function klikYes() {
+    document.getElementById("page1").classList.add("hidden");
+    document.getElementById("success").classList.remove("hidden");
+}
+
+function klikNo() {
+    if (noCount >= 3) return;
+
+    noCount++;
+
+    const no = document.getElementById("no");
+    const message = document.getElementById("message");
+
+    no.style.position = "fixed";
+
+    const padding = 10;
+
+    const maxX = Math.max(
+        padding,
+        window.innerWidth - no.offsetWidth - padding
+    );
+
+    const maxY = Math.max(
+        padding,
+        window.innerHeight - no.offsetHeight - padding
+    );
+
+    const randomX = padding + Math.random() * (maxX - padding);
+    const randomY = padding + Math.random() * (maxY - padding);
+
+    no.style.left = randomX + "px";
+    no.style.top = randomY + "px";
+
+    if (noCount < 3) {
+        message.innerHTML =
+            "WKWKWK GAK BISA KABUR BOY! 😂<br>" +
+            "ATTEMPT: " + noCount + "/3";
+    } else {
+        message.innerHTML =
+            "⚠️ SYSTEM WARNING ⚠️<br><br>" +
+            "WADUH! SISTEMNYA BILANG KAMU HARUS SPARING SAMA AKU! 😭<br><br>" +
+            "KALAU MAU, PENCET YES, FAQIH! 🔥";
+    }
+}
+</script>
+
+</body>
+</html>
