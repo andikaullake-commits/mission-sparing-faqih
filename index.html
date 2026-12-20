@@ -199,7 +199,22 @@ button:active {
 </head>
 
 <body>
+<video autoplay muted loop playsinline id="gojo-bg">
+  <source src="a36225fcfae4bdf8d3e6aecbafc323528.mp4" type="video/mp4">
+</video>
 
+<style>
+#gojo-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+  z-index: -1;
+  pointer-events: none;
+}
+</style>
 <div class="container" id="page1">
 
     <div class="tag">⚠️ SPECIAL MISSION ⚠️</div>
